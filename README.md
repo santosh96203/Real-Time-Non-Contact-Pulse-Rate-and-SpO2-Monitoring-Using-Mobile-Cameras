@@ -1,7 +1,6 @@
 **Real-Time Non-Contact Pulse Rate & SpO₂ Monitoring Using Mobile Cameras**
 
-**Overview
-**
+**Overview**
 
 This project presents a cross-platform healthcare monitoring system that estimates Pulse Rate, SpO₂ trends, and Cardiac Rhythm using smartphone cameras through Remote Photoplethysmography (rPPG) and Video Photoplethysmography (VPG) techniques.
 
